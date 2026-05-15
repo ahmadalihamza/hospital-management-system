@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Doctors Management</title>
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <h2>HMIS</h2>
+
+            <ul>
+
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fa fa-home"></i> Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="patients.html">
+                        <i class="fa fa-user-injured"></i> Patients
+                    </a>
+                </li>
+
+                <li>
+                    <a href="doctors.html">
+                        <i class="fa fa-user-doctor"></i> Doctors
+                    </a>
+                </li>
+
+                <li>
+                    <a href="appointments.html">
+                        <i class="fa fa-calendar-check"></i> Appointments
+                    </a>
+                </li>
+
+                <li>
+                    <a href="billing.html">
+                        <i class="fa fa-file-invoice-dollar"></i> Billing
+                    </a>
+                </li>
+
+                <li>
+                    <a href="prescriptions.html">
+                        <i class="fa fa-prescription"></i> Prescriptions
+                    </a>
+                </li>
+
+                <li>
+                    <a href="admin.html">
+                        <i class="fa fa-lock"></i> Admin
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reports.html">
+                        <i class="fa fa-chart-line"></i> Reports
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        <i class="fa fa-hospital"></i> About
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- MAIN -->
+
+        <div class="main">
+
+            <!-- NAVBAR -->
+
+            <div class="navbar">
+
+                <h1>Doctor Scheduling</h1>
+
+                <input
+                    type="text"
+                    id="searchDoctor"
+                    placeholder="Search Doctor..."
+                    class="search-input"
+                >
+
+            </div>
+
+            <!-- FORM -->
+
+            <div class="form-container">
+
+                <h2>Add Doctor</h2>
+
+                <br>
+
+                <div class="form-group">
+                    <label>Doctor Name</label>
+                    <input type="text" id="doctorName">
+                </div>
+
+                <div class="form-group">
+                    <label>Specialization</label>
+
+                    <select id="doctorSpecialization">
+
+                        <option>Cardiologist</option>
+                        <option>Dentist</option>
+                        <option>Neurologist</option>
+                        <option>Orthopedic</option>
+                        <option>General Physician</option>
+                        <option>Pediatrician</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Working Days</label>
+                    <input type="text"
+                        id="doctorDays"
+                        placeholder="Mon - Fri">
+                </div>
+
+                <div class="form-group">
+                    <label>Available Timings</label>
+                    <input type="text"
+                        id="doctorTiming"
+                        placeholder="9 AM - 5 PM">
+                </div>
+
+                <div class="form-group">
+
+                    <label>Status</label>
+
+                    <select id="doctorStatus">
+
+                        <option>Available</option>
+                        <option>Busy</option>
+
+                    </select>
+
+                </div>
+
+                <button class="btn"
+                    onclick="addDoctor()">
+
+                    Add Doctor
+
+                </button>
+
+            </div>
+
+            <!-- DOCTOR CARDS -->
+
+            <div class="doctor-grid"
+                id="doctorContainer">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

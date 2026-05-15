@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Billing System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <h2>HMIS</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html"><i class="fa fa-home"></i> Dashboard</a></li>
+            <li><a href="patients.html"><i class="fa fa-user-injured"></i> Patients</a></li>
+            <li><a href="doctors.html"><i class="fa fa-user-doctor"></i> Doctors</a></li>
+            <li><a href="appointments.html"><i class="fa fa-calendar-check"></i> Appointments</a></li>
+            <li><a href="billing.html"><i class="fa fa-file-invoice-dollar"></i> Billing</a></li>
+            <li><a href="prescriptions.html"><i class="fa fa-prescription"></i> Prescriptions</a></li>
+            <li><a href="admin.html"><i class="fa fa-lock"></i> Admin</a></li>
+            <li><a href="reports.html"><i class="fa fa-chart-line"></i> Reports</a></li>
+            <li><a href="about.html"><i class="fa fa-hospital"></i> About</a></li>
+
+        </ul>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="main">
+
+        <div class="navbar">
+
+            <h1>Billing & Invoice System</h1>
+
+        </div>
+
+        <!-- BILL FORM -->
+
+        <div class="form-container">
+
+            <h2>Create Invoice</h2>
+
+            <br>
+
+            <div class="form-group">
+
+                <label>Patient Name</label>
+
+                <select id="billPatient"></select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Consultation Fee</label>
+
+                <input type="number" id="consultFee">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Medicine Charges</label>
+
+                <input type="number" id="medicineFee">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Test Charges</label>
+
+                <input type="number" id="testFee">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Room Charges</label>
+
+                <input type="number" id="roomFee">
+
+            </div>
+
+            <button class="btn" onclick="generateBill()">
+                Generate Invoice
+            </button>
+
+        </div>
+
+        <!-- BILL TABLE -->
+
+        <div class="table-container">
+
+            <h2>Billing History</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Patient</th>
+                        <th>Total</th>
+                        <th>Tax</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="billTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patients Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <h2>HMIS</h2>
+
+            <ul>
+
+                <li><a href="dashboard.html">
+                    <i class="fa fa-home"></i> Dashboard
+                </a></li>
+
+                <li><a href="patients.html">
+                    <i class="fa fa-user-injured"></i> Patients
+                </a></li>
+
+                <li><a href="doctors.html">
+                    <i class="fa fa-user-doctor"></i> Doctors
+                </a></li>
+
+                <li><a href="appointments.html">
+                    <i class="fa fa-calendar-check"></i> Appointments
+                </a></li>
+
+                <li><a href="billing.html">
+                    <i class="fa fa-file-invoice-dollar"></i> Billing
+                </a></li>
+
+                <li><a href="prescriptions.html">
+                    <i class="fa fa-prescription"></i> Prescriptions
+                </a></li>
+
+                <li><a href="admin.html">
+                    <i class="fa fa-lock"></i> Admin
+                </a></li>
+
+                <li><a href="reports.html">
+                    <i class="fa fa-chart-line"></i> Reports
+                </a></li>
+
+                <li><a href="about.html">
+                    <i class="fa fa-hospital"></i> About
+                </a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- MAIN -->
+
+        <div class="main">
+
+            <!-- NAVBAR -->
+
+            <div class="navbar">
+
+                <h1>Patient Registration</h1>
+
+                <input
+                    type="text"
+                    id="searchPatient"
+                    placeholder="Search Patient..."
+                    class="search-input"
+                >
+
+            </div>
+
+            <!-- FORM -->
+
+            <div class="form-container">
+
+                <h2>Add New Patient</h2>
+
+                <br>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="patientName">
+                </div>
+
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" id="patientAge">
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+
+                    <select id="patientGender">
+
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Contact Number</label>
+                    <input type="text" id="patientContact">
+                </div>
+
+                <div class="form-group">
+                    <label>Address</label>
+                    <textarea id="patientAddress"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Blood Group</label>
+
+                    <select id="patientBlood">
+
+                        <option>A+</option>
+                        <option>B+</option>
+                        <option>AB+</option>
+                        <option>O+</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Disease / Problem</label>
+                    <input type="text" id="patientDisease">
+                </div>
+
+                <div class="form-group">
+                    <label>Emergency Contact</label>
+                    <input type="text" id="patientEmergency">
+                </div>
+
+                <button class="btn" onclick="addPatient()">
+                    Add Patient
+                </button>
+
+            </div>
+
+            <!-- PATIENT TABLE -->
+
+            <div class="table-container">
+
+                <h2>Patients List</h2>
+
+                <br>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Gender</th>
+                            <th>Blood</th>
+                            <th>Disease</th>
+                            <th>Actions</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="patientTableBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

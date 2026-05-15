@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Panel</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<h2>HMIS Admin</h2>
+
+<ul>
+
+<li><a href="dashboard.html"><i class="fa fa-home"></i> Dashboard</a></li>
+<li><a href="patients.html">Patients</a></li>
+<li><a href="doctors.html">Doctors</a></li>
+<li><a href="appointments.html">Appointments</a></li>
+<li><a href="billing.html">Billing</a></li>
+<li><a href="prescriptions.html">Prescriptions</a></li>
+<li><a href="admin.html">Admin</a></li>
+<li><a href="reports.html">Reports</a></li>
+<li><a href="about.html">About</a></li>
+
+</ul>
+
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<div class="navbar">
+<h1>Admin Dashboard</h1>
+</div>
+
+<!-- STATS CARDS -->
+<div class="cards">
+
+<div class="card">
+<h3>Total Patients</h3>
+<p id="totalPatients">0</p>
+</div>
+
+<div class="card">
+<h3>Total Doctors</h3>
+<p id="totalDoctors">0</p>
+</div>
+
+<div class="card">
+<h3>Total Appointments</h3>
+<p id="totalAppointments">0</p>
+</div>
+
+<div class="card">
+<h3>Total Revenue</h3>
+<p id="totalRevenue">$0</p>
+</div>
+
+</div>
+
+<!-- CHART -->
+<div class="table-container">
+<h2>System Analytics</h2>
+<canvas id="adminChart"></canvas>
+</div>
+
+<!-- ACTIVITY LOG -->
+<div class="table-container">
+
+<h2>Recent System Activity</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Module</th>
+<th>Action</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="activityLog"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
